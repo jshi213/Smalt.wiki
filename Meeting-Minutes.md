@@ -6,7 +6,7 @@ The following are records of our Meeting Minutes we stored on our shared Project
 * Decided on app layout
 * Made initial Figma wireframes
 * Discussed GitHub workflow
-* Spoke about how we would manage around timezone differences
+* Spoke about how we would manage around timezone differences and commitments outside of Uni
 * Made initial commit onto repo
 
 ### 07/04/21 - Zoom meeting
@@ -28,7 +28,6 @@ The following are records of our Meeting Minutes we stored on our shared Project
 ### 25/04/21 - In-person & Zoom meeting
 * Discussed issues with backend - errors when compiling.
 * Added more issues to be worked on
-* We felt it was necessary to change the methodology from Software Development Lifecycle to Agile Methodology
 
 ### 01/05/21 - In-person & Zoom meeting
 * Discussed Spotify API documentation and the endpoints required
