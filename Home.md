@@ -6,8 +6,6 @@ After cloning your forked repo, run `git remote add upstream https://github.com/
 ## Meeting Minutes
 Please refer to the Meeting Minutes Page
 
-## Project Management Methodology
-Please refer to the Project Management Methodology Page
 
 
  
