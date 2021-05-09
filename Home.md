@@ -4,7 +4,10 @@ Welcome to the Smalt wiki!
 After cloning your forked repo, run `git remote add upstream https://github.com/jshi213/Smalt.git`
 
 ## Meeting Minutes
-Please refer to the [https://github.com/jshi213/Smalt/wiki/Meeting-Minutes](Meeting Minutes) Page
+Please refer to the Meeting Minutes Page
+
+## Project Management Methodology
+Please refer to the Project Management Methodology Page
 
 
  
