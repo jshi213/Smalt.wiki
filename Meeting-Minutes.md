@@ -18,6 +18,7 @@ The following are records of our Meeting Minutes we stored on our shared Project
 
 ### 16/04/21 - Zoom meeting
 * Create issues on GitHub by Joel
+* 
 
 
 
@@ -27,7 +28,7 @@ The following are records of our Meeting Minutes we stored on our shared Project
 * Added more issues to be worked on 
 
 ### 25/04/21 - In-person & Zoom meeting
-* Discussed issues with backend
+* Discussed issues with backend - errors when compiling. This was resolved on the call
 * Added more issues to be worked on
 * We felt it was necessary to change the methodology from Software Development Lifecycle to Agile Methodology
 
